@@ -1,4 +1,4 @@
-### ## Welcome to the voltix-ecommerce wiki!
+## Welcome to the voltix-ecommerce wiki!
 
 # Description: 
 Voltix is a full-stack e-commerce system that has transitioned from a frontend prototype to a production-ready application.
